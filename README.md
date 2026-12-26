@@ -59,13 +59,12 @@ Meu objetivo é evoluir profissionalmente nas áreas de desenvolvimento de siste
 ## 📊 Estatísticas do GitHub
 
 <div align="center">
-  <img alt="Estatísticas de Eduardo no GitHub" height="165" src="https://github-readme-stats.vercel.app/api?username=EduardoMaggioli&show_icons=true&theme=github_dark&locale=pt-br&hide_border=true" />
-  <img alt="Linguagens mais utilizadas" height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EduardoMaggioli&layout=compact&theme=github_dark&locale=pt-br&hide_border=true" />
+  <img alt="Estatísticas do GitHub" height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=EduardoMaggioli&amp;theme=github_dark" />
+  <img alt="Linguagens por repositório" height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=EduardoMaggioli&amp;theme=github_dark" />
 </div>
 
-### Atividade de contribuições
-
-[![GitHub Activity](https://github-readme-activity-graph.vercel.app/graph?username=EduardoMaggioli&bg_color=0d1117&color=58a6ff&line=0969da&point=ffffff&hide_border=true)](https://github.com/EduardoMaggioli)
+[![Repositórios](https://img.shields.io/badge/Repositórios-Ver%20projetos-0969DA?style=for-the-badge&logo=github)](https://github.com/EduardoMaggioli?tab=repositories)
+[![Contribuições](https://img.shields.io/badge/Contribuições-Ver%20atividade-0D1117?style=for-the-badge&logo=github)](https://github.com/EduardoMaggioli#js-contribution-activity)
 
 ## 📫 Contato
 
