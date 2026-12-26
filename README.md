@@ -1,12 +1,8 @@
 <div align="center">
 
-# Eduardo Maggioli dos Santos
+![Eduardo Maggioli dos Santos](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0969DA&height=170&section=header&text=Eduardo%20Maggioli%20dos%20Santos&fontSize=34&fontColor=FFFFFF&fontAlignY=38&desc=Desenvolvimento%20de%20Sistemas%20%7C%20ERP%20%7C%20Tecnologia&descSize=15&descAlignY=60)
 
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0969DA&height=140&section=header&text=Eduardo%20Maggioli&fontSize=40&fontColor=FFFFFF)
-
-**Análise e Desenvolvimento de Sistemas | ERP | Tecnologia e Processos**
-
-[![GitHub](https://img.shields.io/badge/GitHub-EduardoMaggioli-0D1117?style=for-the-badge&logo=github)](https://github.com/EduardoMaggioli)
+**Estudante de ADS • Tecnologia e melhoria de processos**
 
 </div>
 
@@ -68,12 +64,11 @@ Meu objetivo é evoluir profissionalmente nas áreas de desenvolvimento de siste
 
 ## 📫 Contato
 
-[![GitHub](https://img.shields.io/badge/Meu_GitHub-0969DA?style=for-the-badge&logo=github)](https://github.com/EduardoMaggioli)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conecte--se%20comigo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduardo-maggioli-943703268/)
+[![GitHub](https://img.shields.io/badge/GitHub-Meus%20projetos-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EduardoMaggioli?tab=repositories)
+
+---
 
 <div align="center">
-
-**Tecnologia, aprendizado contínuo e melhoria de processos.**
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0969DA&height=100&section=footer)
-
+  <sub>Tecnologia • Aprendizado contínuo • Melhoria de processos</sub>
 </div>
