@@ -11,7 +11,7 @@
 
 ## 👨‍💻 Sobre mim
 
-Olá! Sou Eduardo, estudante de **Análise e Desenvolvimento de Sistemas no UNISAL Campinas** e atuo na área de Planejamento, Programação e Controle da Produção (PPCP).
+Olá! Sou Eduardo, estudante de **Análise e Desenvolvimento de Sistemas** e atuo na área de Planejamento, Programação e Controle da Produção (PPCP).
 
 Tenho experiência com o ERP TOTVS Protheus, processos industriais e rotinas de produção. Busco unir tecnologia e conhecimento de negócios para desenvolver soluções que contribuam para a eficiência dos processos.
 
