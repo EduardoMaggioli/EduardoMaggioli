@@ -45,7 +45,7 @@ Meu objetivo é evoluir profissionalmente nas áreas de desenvolvimento de siste
 | **UNIMOVI** | Portal de mobilidade universitária com informações sobre transporte, horários e trajetos. | HTML, CSS, JavaScript, Figma |
 | **CampusFlow** | Sistema acadêmico para cadastro de alunos, notas e cálculo de médias. | HTML, CSS, JavaScript |
 
-[![UNIMOVI — Ver protótipo no Figma](https://img.shields.io/badge/UNIMOVI-Ver%20protótipo%20no%20Figma-0969DA?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/design/qYTkFGds8KMK5mvglSjjkd/Portal-UNIMOVI-%E2%80%94-Prot%C3%B3tipo-Desktop--c%C3%B3pia-?t=VUHqIvFct5nHTD4G-0)
+[![UNIMOVI — Ver protótipo no Figma](https://img.shields.io/badge/UNIMOVI-Ver%20protótipo%20no%20Figma-0969DA?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/proto/qYTkFGds8KMK5mvglSjjkd/Portal-UNIMOVI-%E2%80%94-Prot%C3%B3tipo-Desktop--c%C3%B3pia-?node-id=0-1)
 
 ## 📚 Atualmente estudando
 
