@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./profile-identity.png" alt="Eduardo Maggioli — perfil com nome em 3D e retrato ASCII" width="900" />
+<img src="./cozy-developer.png" alt="Eduardo Maggioli — quarto de desenvolvedor em pixel art" width="960" />
 
 **Estudante de ADS | PPCP | Tecnologia e melhoria de processos**
 
