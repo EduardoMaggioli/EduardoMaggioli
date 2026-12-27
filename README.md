@@ -1,6 +1,6 @@
 <div align="center">
 
-![Eduardo Maggioli dos Santos](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0969DA&height=170&section=header&text=Eduardo%20Maggioli%20dos%20Santos&fontSize=34&fontColor=FFFFFF&fontAlignY=38&desc=Desenvolvimento%20de%20Sistemas%20%7C%20ERP%20%7C%20Tecnologia&descSize=15&descAlignY=60)
+<img src="./profile-identity.png" alt="Eduardo Maggioli — perfil com nome em 3D e retrato ASCII" width="900" />
 
 **Estudante de ADS | PPCP | Tecnologia e melhoria de processos**
 

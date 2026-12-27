@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340" role="img" aria-labelledby="title desc">
+<title id="title">Eduardo Maggioli</title><desc id="desc">Dark technology-themed banner with three-dimensional typography and an ASCII portrait of Eduardo.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101b2b"/><stop offset="1" stop-color="#061016"/></linearGradient><linearGradient id="name" x2="0" y2="1"><stop stop-color="#f1fff9"/><stop offset="1" stop-color="#65e8c1"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#83e8d0" stroke-opacity=".035"/></pattern></defs>
+<rect x="1" y="1" width="898" height="338" rx="19" fill="url(#bg)" stroke="#264b50" stroke-width="2"/>
+<rect x="2" y="2" width="896" height="336" rx="18" fill="url(#grid)"/>
+<path d="M39 31h55M39 31v18M861 310h-55M861 310v-18" fill="none" stroke="#5de7b5" stroke-width="2"/>
+<g font-family="monospace">
+<circle cx="45" cy="65" r="4" fill="#56e9b9"/><text x="57" y="69" fill="#8cb9b7" font-size="12" letter-spacing="1.6">DESENVOLVIMENTO DE SISTEMAS</text>
+<g font-size="62" font-weight="900" letter-spacing="-2">
+<text x="45" y="143" fill="#102e37" stroke="#287d78" stroke-width="1">EDUARDO</text><text x="48" y="140" fill="#145450">EDUARDO</text><text x="51" y="137" fill="#257d6e">EDUARDO</text><text x="54" y="134" fill="url(#name)">EDUARDO</text>
+<text x="45" y="207" fill="#102e37" stroke="#287d78" stroke-width="1">MAGGIOLI</text><text x="48" y="204" fill="#145450">MAGGIOLI</text><text x="51" y="201" fill="#257d6e">MAGGIOLI</text><text x="54" y="198" fill="url(#name)">MAGGIOLI</text></g>
+<text x="47" y="239" fill="#d0e2e5" font-size="15">PPCP  /  ERP  /  TECNOLOGIA</text>
+<text x="47" y="264" fill="#829da6" font-size="12">Processos, código e aprendizado contínuo.</text>
+<rect x="495" y="22" width="373" height="289" rx="12" fill="#071218" stroke="#285454"/>
+<g font-size="10.3" fill="#76d8c1" opacity=".96"><text x="511" y="44" xml:space="preserve">#####################################*=+;;=***=;;;+;:··..</text>
+<text x="511" y="52.3" xml:space="preserve">#######################%%%%#########*=;;;+====+::;++:····</text>
+<text x="511" y="60.6" xml:space="preserve">#########%%%%%%%###%%%#######%%%###*=;;;;;;;;;;;;;+;:···:</text>
+<text x="511" y="68.9" xml:space="preserve">########**=+;;;;;;;+;;;;+;;;;;=*###*+;;;::;;;;;;;;;:·····</text>
+<text x="511" y="77.2" xml:space="preserve">#####*=+:··..··;;;;;::;;:::·..··;+==+;;;;;;:··:;;;;·.····</text>
+<text x="511" y="85.5" xml:space="preserve">###=;··:::····;=+:::·:;:··...··.·..·:++;;;:·...·;;:·..···</text>
+<text x="511" y="93.80000000000001" xml:space="preserve">##+··········:=*;::·.···..........·. .·;;;:·...·::·......</text>
+<text x="511" y="102.10000000000001" xml:space="preserve">##=·..··.....=*;····............. .·..  ·==++++++++++;;;;</text>
+<text x="511" y="110.4" xml:space="preserve">##=·....... ;=;·.............·. ..  ..   +#***####*******</text>
+<text x="511" y="118.7" xml:space="preserve">##=....... .==:·..........      ..   .. .=#########******</text>
+<text x="511" y="127" xml:space="preserve">##*·.... .;;=;···.......·........·..·..:=%%%%%%%%%%%%%%%%</text>
+<text x="511" y="135.3" xml:space="preserve">###=·....+*+=;:·:····;;:::····:;+;;:·.:*#############****</text>
+<text x="511" y="143.60000000000002" xml:space="preserve">####+....;=+=+;::·:;==++;+;:::++++;;:::+++++++++++;;;;:::</text>
+<text x="511" y="151.9" xml:space="preserve">#####=·..:=**+::··:==+;;++==+++++;;;:·.+===++++++++;;;::·</text>
+<text x="511" y="160.20000000000002" xml:space="preserve">######*:.:***+:···;=++:;;+======+;:··.:#***=======++;;:·.</text>
+<text x="511" y="168.5" xml:space="preserve">########++***+;::;+++++;:+=======+;:::;+#***====+++;;:·..</text>
+<text x="511" y="176.8" xml:space="preserve">#######%#***#=+;+===++==;+========++::;:+*=***==++;;:·...</text>
+<text x="511" y="185.10000000000002" xml:space="preserve">########*==*#=+=**============+++=++::;::;;+***==++;:·...</text>
+<text x="511" y="193.4" xml:space="preserve">######+;;:;#*===*====+=======++++++;:::;;:::=***=++;:·...</text>
+<text x="511" y="201.70000000000002" xml:space="preserve">####+:·.·=%*========+++++++++++++++;···:+;·:=###*=+;:. ..</text>
+<text x="511" y="210" xml:space="preserve">###%;.·.·+*===+=====+++;;;+++++++;:·.++;;;;:+###**=;:. ..</text>
+<text x="511" y="218.3" xml:space="preserve">###*;··....·:;+====++;::;;;;;;;;;:::;+;;;+=+=*##**=;·.  .</text>
+<text x="511" y="226.60000000000002" xml:space="preserve">##;::::·......·;==++;:::::::·:;;;;::=+;+=;++;+*#**=;·.   </text>
+<text x="511" y="234.9" xml:space="preserve">=;::::····.... .·;;;:·::·+=;+;;;;·:+*++=;;=;:++;+*=;·    </text>
+<text x="511" y="243.20000000000002" xml:space="preserve">;;;:::::···.. .. .::··:;;:··;;;++++=+++;:+;:++:;;==;·    </text>
+<text x="511" y="251.50000000000003" xml:space="preserve">;:::······...     .··:;;;;;;:...;++====;++:;;;=+::+;.    </text>
+<text x="511" y="259.8" xml:space="preserve">:::···....···..    ..·:;;;;;;+;==::+=====++====;··;:.    </text>
+<text x="511" y="268.1" xml:space="preserve">:::::::::::·:.       .·:+;::;++++;::;;;++=====+·..·:.    </text>
+<text x="511" y="276.40000000000003" xml:space="preserve">···········:··..      ..···::;;;;;;+;;;:;++++;·...··. ...</text>
+<text x="511" y="284.70000000000005" xml:space="preserve">···.....·····......   ...·:::::::::;:;+;;+++;:···:;:.....</text>
+<text x="511" y="293" xml:space="preserve">·.······..................···············::::·;+=*+·..·..</text>
+<text x="511" y="301.3" xml:space="preserve">..............   ..  ... ............··      .. :=;·.... </text>
+</g>
+<path d="M484 40v238" stroke="#2d5b60" stroke-dasharray="3 7"/>
+<path d="M43 290h416" stroke="#2d5057"/>
+<text x="47" y="314" font-size="12" fill="#87b2b5">SQL  ·  JAVASCRIPT  ·  C  ·  FIGMA  ·  GIT</text>
+</g></svg>
